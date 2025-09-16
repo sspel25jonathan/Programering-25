@@ -1,0 +1,14 @@
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\bin\Debug\net9.0\uppgift4.exe
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\bin\Debug\net9.0\uppgift4.deps.json
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\bin\Debug\net9.0\uppgift4.runtimeconfig.json
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\bin\Debug\net9.0\uppgift4.dll
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\bin\Debug\net9.0\uppgift4.pdb
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\uppgift4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\uppgift4.AssemblyInfoInputs.cache
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\uppgift4.AssemblyInfo.cs
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\uppgift4.csproj.CoreCompileInputs.cache
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\uppgift4.dll
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\refint\uppgift4.dll
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\uppgift4.pdb
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\uppgift4.genruntimeconfig.cache
+C:\Users\Axevalla\Downloads\Codeing 25\uppgift4\obj\Debug\net9.0\ref\uppgift4.dll

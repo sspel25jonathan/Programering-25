@@ -1,0 +1,14 @@
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\bin\Debug\net8.0\Uppgifter code.exe
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\bin\Debug\net8.0\Uppgifter code.deps.json
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\bin\Debug\net8.0\Uppgifter code.runtimeconfig.json
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\bin\Debug\net8.0\Uppgifter code.dll
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\bin\Debug\net8.0\Uppgifter code.pdb
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\Uppgifter code.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\Uppgifter code.AssemblyInfoInputs.cache
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\Uppgifter code.AssemblyInfo.cs
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\Uppgifter code.csproj.CoreCompileInputs.cache
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\Uppgifter code.dll
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\refint\Uppgifter code.dll
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\Uppgifter code.pdb
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\Uppgifter code.genruntimeconfig.cache
+C:\Users\Axevalla\Downloads\Codeing 25\Uppgifter code\Uppgifter code\obj\Debug\net8.0\ref\Uppgifter code.dll
